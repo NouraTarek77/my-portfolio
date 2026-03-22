@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <title>Final Project</title>
+</head>
+<header>
+    <nav>
+        <h1><a href="#home">NouraTarek</a></h1>
+        <div class="menu-toggle">
+    ☰
+</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+    </ul>
+    </nav>
+  </header>
+<body>
+    <div class="home" id="home">
+       <div class="text">
+         <h2 class="h-home">Hi, I'm a Front-End,<br> Developer</h2>
+    <p class="p-home">I design and build a clean, responsive website with a focus on<br> user experience and modern web technologies. Welcome to<br> my portfolio!</p>
+    <div class="icon">
+  <a href="#projects">view projects</a>
+</div>
+       </div>
+     <div class="home-img">
+         <img src="Home img.png" alt="home-image" width="300" height="300">
+     </div>
+    </div>
+<div class="about" id="about">
+    <h3>About Me</h3>
+    <div class="about-content">
+        <div class="about-img">
+            <img src="about img.png" alt="about-img" width="250" height="250">
+        </div>
+        <div class="about-p">
+            <p>
+                I'm a passionate front-end developer and computer science student who loves turning ideas into interactive, accessible web experience. I enjoy working with HTML, CSS, and Javascript to create clean, user-friendly interfaces. When I'm not coding, you can find me exploring open-source projects, attending tech meetups, or reading about the latest in web development.
+            </p>
+        </div>
+    </div>
+</div>
+<div class="skills" id="skills">
+    <h3>Skills</h3>
+
+    <div class="skill" data-icon="fa-brands fa-html5" data-title="HTML" data-info="HTML (HyperText Markup Language) is the standard language used to create and structure content on the web. It defines headings, paragraphs, images, links, and other elements, forming the backbone of every website.">
+        <i class="fa-brands fa-html5"></i>
+        <p>HTML</p>
+    </div>
+
+    <div class="skill" data-icon="fa-brands fa-css3-alt" data-title="CSS" data-info="CSS (Cascading Style Sheets) is used to style and layout web pages. It controls colors, fonts, spacing, positioning, and responsiveness, making websites visually appealing and user-friendly.">
+        <i class="fa-brands fa-css3-alt"></i>
+        <p>CSS</p>
+    </div>
+
+    <div class="skill" data-icon="fa-brands fa-js" data-title="JavaScript" data-info="JavaScript is a programming language that makes websites interactive. It can update content dynamically, handle events, and control multimedia, enhancing user experience.">
+        <i class="fa-brands fa-js"></i>
+        <p>JavaScript</p>
+    </div>
+
+    <div class="skill" data-icon="fa-brands fa-git-alt" data-title="Git" data-info="Git is a version control system that tracks changes in code. It helps developers collaborate efficiently and manage project history safely.">
+        <i class="fa-brands fa-git-alt"></i>
+        <p>Git</p>
+    </div>
+
+    <div class="skill" data-icon="fa-solid fa-mobile-screen-button" data-title="Responsive Design" data-info="Responsive Design ensures web pages look and function well on all devices, from desktops to tablets and smartphones.">
+        <i class="fa-solid fa-mobile-screen-button"></i>
+        <p>Responsive Design</p>
+    </div>
+
+    <div class="skill" data-icon="fa-solid fa-layer-group" data-title="Flexbox" data-info="Flexbox is a CSS layout module that allows flexible and efficient arrangement of elements within a container, making alignment and spacing easier.">
+        <i class="fa-solid fa-layer-group"></i>
+        <p>Flexbox</p>
+    </div>
+
+    <div class="skill" data-icon="fa-solid fa-code" data-title="DOM Manipulation" data-info="DOM Manipulation is the process of dynamically changing HTML elements, attributes, and content using JavaScript to create interactive web pages.">
+        <i class="fa-solid fa-code"></i>
+        <p>DOM Manipulation</p>
+    </div>
+</div>
+<div id="overlay">
+    <div id="skill-popup">
+        <i id="popup-icon"></i>
+        <h4 id="popup-title"></h4>
+        <p id="popup-info"></p>
+        <span id="close-popup">&times;</span>
+    </div>
+</div>
+
+
+ <div class="projects" id="projects">
+    <h3>Projects</h3>
+   <div class="project-cards">
+     <div class="project-card" id="view-btn">
+        <img src="my portfoilio.jpg" alt="my portfolio" width="300" height="160">
+        <h4>Portfolio Website</h4>
+        <p>A fully responsive personal Portfolio website built with HTML, CSS and JavaScript. It features smooth scrolling navigation, dynamically generated content sections, and a clean academic design theme. </p>
+       <a href="" target="_blank"><button >View project</button></a>
+    </div>
+    <div class="project-card">
+        <img src="waether.jpg" alt="weather" width="300" height="160">
+        <h4>Weather App</h4>
+        <p>A weather application that allows users to search for any city and view current temperature, humidity, and weather conditions. It uses a clean card-based layout with icons representing different weather states. </p>
+       <button>View project</button>
+    </div>
+    
+    <div class="project-card">
+        <img src="todo app.jpg" alt="todo app"width="300" height="160" >
+        <h4>Todo List App</h4>
+        <p>A task management application where users can add new tasks, mark them as complete, and delete them. Data is saved in the browser using local storage so tasks persist between sessions.</p>
+       <br> <button>View project</button>
+    </div>
+   </div>
+ </div>   
+    
+    <div class="contact" id="contact">
+        <h3>Contact</h3>
+         <div class="contact-form">
+
+            <form id="contact-form">
+
+                <label for="name">Name</label>
+                
+                <input type="text" name="username" id="name" placeholder="Enter your name" required>
+            
+            <label for="email">Email</label>
+            
+            <input type="email" name="address" id="email" placeholder="Enter your email" required>
+            
+            <label for="message">Message</label>
+            
+            <textarea rows="5" cols="40" name="bio" id="message" placeholder="Write your message here"></textarea>
+           <div id="error-message" class="error-message"></div>
+
+            <button type="submit" id="submit-btn">send Message</button>
+            </form>
+            
+         </div>
+      </div>
+
+<footer>
+    <div class="footer">
+       <a href="https://github.com/NouraTarek77" target="_blank"><i class="fab fa-github fa-2x"></i></a>
+         <a href="https://www.linkedin.com/in/noura-tarek-66a49a378?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin fa-2x"></i></a>
+ <a href="https://www.facebook.com/share/18AWncMquL/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook fa-2x"></i></a>
+          
+        <p class="copy">&copy; 2026 Noura Tarek. All Right Reserved.</p>
+    </div>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
